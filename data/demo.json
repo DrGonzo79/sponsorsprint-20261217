@@ -1,0 +1,17 @@
+{
+  "athlete": {
+    "name": "Maya Brooks",
+    "school": "Lakeview College",
+    "sport": "Women's soccer",
+    "location": "Cedar Falls, IA",
+    "followers": 3400,
+    "engagementRate": 6.8,
+    "achievement": "All-conference midfielder; youth camp volunteer"
+  },
+  "businesses": [
+    {"name": "Trailhead Coffee", "category": "Cafe", "fit": "Student-heavy morning traffic and community events", "budget": 500},
+    {"name": "Northside Physical Therapy", "category": "Wellness", "fit": "Athlete recovery education and local credibility", "budget": 800},
+    {"name": "Cedar Cycle Co.", "category": "Outdoor retail", "fit": "Active audience and weekend community rides", "budget": 650}
+  ],
+  "disclaimer": "All names, businesses, metrics, and contact details are fictional demo fixtures. No compliance approval is implied."
+}

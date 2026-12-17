@@ -1,0 +1,1 @@
+"""SponsorSprint backend package."""
